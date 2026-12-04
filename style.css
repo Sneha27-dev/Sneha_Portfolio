@@ -772,13 +772,18 @@ footer p {
     height: 320px;
     background: var(--accent-pale);
   }
-  .hero-photo-wrap { padding-top: 0; }
+  .hero-photo-wrap {
+    padding-top: 20px;
+    align-items: flex-end;
+    justify-content: center;
+  }
   .hero-photo-wrap img {
     width: auto;
-    height: 100%;
-    max-width: none;
-    object-fit: cover;
-    object-position: top center;
+    height: auto;
+    max-width: 90%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
   }
   .hero-stat-float { display: none; }
   .hero-left { padding: 140px 32px 60px; }
@@ -824,5 +829,8 @@ footer p {
   #certs { padding: 56px 22px !important; }
   .cert-item { flex-wrap: wrap; gap: 14px; padding: 20px; }
   .contact-detail { flex-wrap: wrap; }
-  .hero-right { height: 260px; }
+  .hero-right {
+    height: 380px;
+    overflow: hidden;
+  }
 }
